@@ -31,32 +31,24 @@
   --white: #ffffff;
 
   /* ===== GRADIENTS ===== */
-  --main-gradient: linear-gradient(
-    135deg,
-    #e8faf3 0%,
-    #bdebdc 42%,
-    #a8dded 100%
-  );
+  --main-gradient: linear-gradient(135deg,
+      #e8faf3 0%,
+      #bdebdc 42%,
+      #a8dded 100%);
 
-  --green-blue-gradient: linear-gradient(
-    135deg,
-    #58bd9d 0%,
-    #42aeb7 50%,
-    #55b9d8 100%
-  );
+  --green-blue-gradient: linear-gradient(135deg,
+      #58bd9d 0%,
+      #42aeb7 50%,
+      #55b9d8 100%);
 
-  --deep-gradient: linear-gradient(
-    135deg,
-    #155b4b 0%,
-    #176080 100%
-  );
+  --deep-gradient: linear-gradient(135deg,
+      #155b4b 0%,
+      #176080 100%);
 
-  --cake-gradient: linear-gradient(
-    135deg,
-    #d7f2e5 0%,
-    #8fd8c1 50%,
-    #79c8df 100%
-  );
+  --cake-gradient: linear-gradient(135deg,
+      #d7f2e5 0%,
+      #8fd8c1 50%,
+      #79c8df 100%);
 
   --serif: "Cormorant Garamond", serif;
   --script: "Dancing Script", cursive;
@@ -88,13 +80,11 @@ body {
   font-family: var(--body);
 
   background:
-    radial-gradient(
-      circle at 0% 0%,
+    radial-gradient(circle at 0% 0%,
       #ffffff 0%,
       #e7f8f0 28%,
       #c8ecdf 58%,
-      #b6e2ef 100%
-    );
+      #b6e2ef 100%);
 }
 
 a {
@@ -119,12 +109,10 @@ canvas {
 
 .glass {
   background:
-    linear-gradient(
-      135deg,
+    linear-gradient(135deg,
       rgba(255, 255, 255, 0.58),
       rgba(191, 239, 222, 0.34),
-      rgba(178, 225, 242, 0.32)
-    );
+      rgba(178, 225, 242, 0.32));
 
   border: 1px solid rgba(255, 255, 255, 0.7);
 
@@ -162,12 +150,10 @@ canvas {
   transform: translateX(-50%);
 
   background:
-    linear-gradient(
-      100deg,
+    linear-gradient(100deg,
       rgba(235, 255, 247, 0.78),
       rgba(202, 239, 229, 0.62),
-      rgba(194, 232, 244, 0.64)
-    );
+      rgba(194, 232, 244, 0.64));
 
   border: 1px solid rgba(255, 255, 255, 0.72);
 
@@ -234,13 +220,11 @@ canvas {
   pointer-events: none;
 
   background:
-    radial-gradient(
-      circle,
+    radial-gradient(circle,
       rgba(73, 198, 192, 0.28) 0%,
       rgba(85, 185, 216, 0.18) 32%,
       rgba(79, 174, 145, 0.08) 55%,
-      transparent 70%
-    );
+      transparent 70%);
 
   filter: blur(3px);
 
@@ -331,12 +315,10 @@ footer,
   padding: 120px 9% 70px;
 
   background:
-    linear-gradient(
-      120deg,
+    linear-gradient(120deg,
       rgba(232, 250, 243, 0.91),
       rgba(199, 239, 222, 0.78),
-      rgba(188, 226, 241, 0.78)
-    ),
+      rgba(188, 226, 241, 0.78)),
     var(--hero-image) center/cover;
 }
 
@@ -345,21 +327,15 @@ footer,
   inset: 0;
 
   background:
-    radial-gradient(
-      circle at 72% 35%,
+    radial-gradient(circle at 72% 35%,
       rgba(255, 255, 255, 0.52),
-      transparent 28%
-    ),
-    radial-gradient(
-      circle at 15% 80%,
+      transparent 28%),
+    radial-gradient(circle at 15% 80%,
       rgba(79, 174, 145, 0.15),
-      transparent 32%
-    ),
-    radial-gradient(
-      circle at 90% 90%,
+      transparent 32%),
+    radial-gradient(circle at 90% 90%,
       rgba(85, 185, 216, 0.18),
-      transparent 30%
-    );
+      transparent 30%);
 }
 
 .hero-content,
@@ -459,12 +435,10 @@ footer,
   color: #ffffff;
 
   background:
-    linear-gradient(
-      135deg,
+    linear-gradient(135deg,
       #176c59,
       #218c73 48%,
-      #278faf 100%
-    );
+      #278faf 100%);
 
   border: 1px solid rgba(255, 255, 255, 0.22);
 
@@ -475,12 +449,10 @@ footer,
 
 .primary:hover {
   background:
-    linear-gradient(
-      135deg,
+    linear-gradient(135deg,
       #20886f,
       #319e86 48%,
-      #3ca8c9 100%
-    );
+      #3ca8c9 100%);
 
   box-shadow:
     0 22px 55px rgba(23, 91, 75, 0.34),
@@ -491,11 +463,9 @@ footer,
   color: var(--green-dark);
 
   background:
-    linear-gradient(
-      135deg,
+    linear-gradient(135deg,
       rgba(232, 250, 243, 0.75),
-      rgba(193, 231, 243, 0.65)
-    );
+      rgba(193, 231, 243, 0.65));
 
   border: 1px solid rgba(49, 134, 111, 0.18);
 
@@ -507,11 +477,9 @@ footer,
   color: #ffffff;
 
   background:
-    linear-gradient(
-      135deg,
+    linear-gradient(135deg,
       #3a9d7f,
-      #349fc0
-    );
+      #349fc0);
 
   border-color: transparent;
 }
@@ -537,12 +505,10 @@ footer,
   border-radius: 32px;
 
   background:
-    linear-gradient(
-      135deg,
+    linear-gradient(135deg,
       rgba(238, 250, 245, 0.74),
       rgba(190, 233, 220, 0.52),
-      rgba(183, 224, 239, 0.55)
-    );
+      rgba(183, 224, 239, 0.55));
 
   border: 1px solid rgba(255, 255, 255, 0.75);
 
@@ -568,12 +534,10 @@ footer,
   text-align: center;
 
   background:
-    linear-gradient(
-      145deg,
+    linear-gradient(145deg,
       rgba(255, 255, 255, 0.68),
       rgba(207, 242, 230, 0.56),
-      rgba(198, 231, 242, 0.54)
-    );
+      rgba(198, 231, 242, 0.54));
 
   border: 1px solid rgba(255, 255, 255, 0.68);
 
@@ -668,12 +632,10 @@ footer,
   color: #ffffff;
   font-size: 23px;
 
-  background: linear-gradient(
-    135deg,
-    #155b4b,
-    #4fae91 55%,
-    #318faf
-  );
+  background: linear-gradient(135deg,
+      #155b4b,
+      #4fae91 55%,
+      #318faf);
 
   border: 1px solid rgba(255, 255, 255, 0.4);
   border-radius: 50%;
@@ -775,12 +737,10 @@ footer,
   padding: 14px 14px 22px;
 
   background:
-    linear-gradient(
-      145deg,
+    linear-gradient(145deg,
       #ffffff,
       #e5f7ef,
-      #dceff5
-    );
+      #dceff5);
 
   border: 1px solid rgba(255, 255, 255, 0.85);
 
@@ -815,12 +775,9 @@ footer,
   border-radius: 18px;
 
   background:
-    linear-gradient(
-      135deg,
+    linear-gradient(135deg,
       var(--green-light),
-      var(--blue-light)
-    )
-    center/cover;
+      var(--blue-light)) center/cover;
 }
 
 .photo video {
@@ -858,7 +815,7 @@ footer,
    ========================================================= */
 
 .reason-grid {
-    display: grid;
+  display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 20px;
   padding: 20px 8% 90px;
@@ -922,12 +879,10 @@ footer,
 
 .reason-front {
   background:
-    linear-gradient(
-      135deg,
+    linear-gradient(135deg,
       rgba(235, 251, 244, 0.88),
       rgba(210, 240, 231, 0.75),
-      rgba(204, 234, 244, 0.75)
-    );
+      rgba(204, 234, 244, 0.75));
 
   border: 1px solid rgba(255, 255, 255, 0.75);
 }
@@ -944,11 +899,9 @@ footer,
   color: #ffffff;
 
   background:
-    linear-gradient(
-      135deg,
+    linear-gradient(135deg,
       rgba(21, 91, 75, 0.70),
-      rgba(39, 143, 175, 0.68)
-    ),
+      rgba(39, 143, 175, 0.68)),
     var(--reason-image);
 
   background-position: center;
@@ -990,11 +943,9 @@ footer,
   color: var(--green-dark);
 
   background:
-    linear-gradient(
-      135deg,
+    linear-gradient(135deg,
       rgba(217, 243, 232, 0.72),
-      rgba(185, 231, 245, 0.70)
-    );
+      rgba(185, 231, 245, 0.70));
 
   border: 1px solid rgba(255, 255, 255, 0.72);
 
@@ -1046,12 +997,10 @@ footer,
   border-radius: 18px;
 
   background:
-    linear-gradient(
-      135deg,
+    linear-gradient(135deg,
       #a9dfcb,
       #70c5b1 50%,
-      #78c9df
-    );
+      #78c9df);
 
   box-shadow:
     0 30px 70px rgba(23, 91, 75, 0.20);
@@ -1071,68 +1020,92 @@ footer,
   height: 160px;
 
   background:
-    linear-gradient(
-      135deg,
+    linear-gradient(135deg,
       #79cdb5,
-      #55b9d8
-    );
+      #55b9d8);
 
-  clip-path: polygon(
-    50% 100%,
-    0 0,
-    100% 0
-  );
+  clip-path: polygon(50% 100%,
+      0 0,
+      100% 0);
 
   transform-origin: top;
 
   transition: 0.7s;
 
   filter:
-    drop-shadow(
-      0 12px 18px
-      rgba(23, 91, 75, 0.12)
-    );
+    drop-shadow(0 12px 18px rgba(23, 91, 75, 0.12));
 }
 
 .envelope.open .flap {
   transform: rotateX(180deg);
 }
 
+/* ===== ROMANTIC LETTER PAPER ===== */
 .letter-paper {
-  min-height: 500px;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
 
-  padding: 46px;
+  min-height: 500px;
+  padding: 48px 46px 36px;
 
   background:
-    linear-gradient(
-      135deg,
-      #f5fffb,
-      #e1f5ec 52%,
-      #dceff6
-    );
+    radial-gradient(circle at 8% 8%,
+      rgba(255, 255, 255, 0.95),
+      transparent 25%),
+    radial-gradient(circle at 95% 95%,
+      rgba(190, 224, 214, 0.28),
+      transparent 32%),
+    linear-gradient(135deg,
+      #fafffd 0%,
+      #edf8f3 52%,
+      #e6f3f7 100%);
 
-  border: 1px solid rgba(255, 255, 255, 0.85);
-
-  border-radius: 34px;
+  border: 1px solid rgba(171, 211, 196, 0.7);
+  border-radius: 30px;
 
   box-shadow:
-    0 30px 80px rgba(23, 91, 75, 0.16);
+    0 24px 60px rgba(35, 104, 85, 0.12),
+    inset 0 0 0 5px rgba(255, 255, 255, 0.35);
 }
 
-.letter-paper h1 {
-  color: var(--green-dark);
+/* Inner frame */
+.letter-paper::before {
+  content: "";
+  position: absolute;
+  inset: 12px;
 
-  font-family: var(--serif);
+  border: 1px solid rgba(157, 199, 184, 0.4);
+  border-radius: 21px;
 
-  font-size: 58px;
+  pointer-events: none;
+  z-index: -1;
 }
 
-.letter-paper p:last-child {
-  color: var(--text-soft);
-
+.letter-paper #typedLetter {
+  padding-bottom: 55px;
+  color: #647a72;
   font-size: 17px;
-
   line-height: 2;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.letter-signoff {
+  position: absolute;
+  right: 46px;
+  bottom: 30px;
+
+  color: #88ad9e;
+  font-family: var(--serif);
+  font-size: 14px;
+  font-style: italic;
+  text-align: right;
+  letter-spacing: 0.3px;
+
+  margin: 0;
+  padding: 0;
+  border: none;
 }
 
 
@@ -1144,13 +1117,11 @@ footer,
   color: #ffffff;
 
   background:
-    radial-gradient(
-      circle at top left,
+    radial-gradient(circle at top left,
       #236b59 0%,
       #164c45 28%,
       #123d4d 58%,
-      #081d28 100%
-    );
+      #081d28 100%);
 }
 
 .night .sub-hero h1,
@@ -1182,11 +1153,9 @@ footer,
 
 .cake-page {
   background:
-    radial-gradient(
-      circle at center,
+    radial-gradient(circle at center,
       rgba(79, 174, 145, 0.18),
-      transparent 45%
-    );
+      transparent 45%);
 }
 
 .cake-page h1,
@@ -1223,13 +1192,11 @@ footer,
   border-radius: 50%;
 
   background:
-    radial-gradient(
-      circle,
+    radial-gradient(circle,
       rgba(73, 198, 192, 0.30) 0%,
       rgba(85, 185, 216, 0.22) 28%,
       rgba(79, 174, 145, 0.16) 48%,
-      transparent 70%
-    );
+      transparent 70%);
 
   filter: blur(4px);
 
@@ -1252,11 +1219,9 @@ footer,
   border-radius: 999px;
 
   background:
-    linear-gradient(
-      135deg,
+    linear-gradient(135deg,
       rgba(79, 174, 145, 0.25),
-      rgba(85, 185, 216, 0.24)
-    );
+      rgba(85, 185, 216, 0.24));
 
   color: rgba(236, 255, 250, 0.92);
 
@@ -1296,11 +1261,9 @@ footer,
   border-radius: 50%;
 
   background:
-    linear-gradient(
-      90deg,
+    linear-gradient(90deg,
       rgba(191, 239, 222, 0.45),
-      rgba(183, 224, 239, 0.50)
-    );
+      rgba(183, 224, 239, 0.50));
 
   transform: translateX(-50%);
 
@@ -1345,11 +1308,9 @@ footer,
   border-radius: 8px;
 
   background:
-    repeating-linear-gradient(
-      45deg,
+    repeating-linear-gradient(45deg,
       #f4fffb 0 7px,
-      #55b9d8 7px 14px
-    );
+      #55b9d8 7px 14px);
 
   box-shadow:
     inset 0 -8px 12px rgba(0, 0, 0, 0.08),
@@ -1368,13 +1329,11 @@ footer,
   border-radius: 50% 50% 45% 45%;
 
   background:
-    radial-gradient(
-      circle at 50% 65%,
+    radial-gradient(circle at 50% 65%,
       #ffffff 0 24%,
       #bfffe3 25% 48%,
       #55d7c4 49% 70%,
-      #3198bd 71% 100%
-    );
+      #3198bd 71% 100%);
 
   transform: translateX(-50%);
 
@@ -1408,18 +1367,14 @@ footer,
   filter: blur(3px);
 
   transform:
-    translateX(-50%)
-    scale(0.3);
+    translateX(-50%) scale(0.3);
 }
 
 .cake.blow .flame {
   opacity: 0;
 
   transform:
-    translateX(-50%)
-    translateY(12px)
-    scale(0.1)
-    rotate(18deg);
+    translateX(-50%) translateY(12px) scale(0.1) rotate(18deg);
 
   box-shadow: none;
 }
@@ -1455,12 +1410,10 @@ footer,
   transform: translateX(-50%);
 
   transition:
-    0.9s cubic-bezier(
-      0.22,
+    0.9s cubic-bezier(0.22,
       0.82,
       0.22,
-      1
-    );
+      1);
 }
 
 .cake-top,
@@ -1488,11 +1441,9 @@ footer,
   border-radius: 999px;
 
   background:
-    linear-gradient(
-      90deg,
+    linear-gradient(90deg,
       rgba(255, 255, 255, 0.55),
-      rgba(255, 255, 255, 0.20)
-    );
+      rgba(255, 255, 255, 0.20));
 }
 
 
@@ -1505,12 +1456,10 @@ footer,
   height: 92px;
 
   background:
-    linear-gradient(
-      135deg,
+    linear-gradient(135deg,
       #74c7a9 0%,
       #4fae91 48%,
-      #51abc6 100%
-    );
+      #51abc6 100%);
 }
 
 
@@ -1523,12 +1472,10 @@ footer,
   height: 84px;
 
   background:
-    linear-gradient(
-      135deg,
+    linear-gradient(135deg,
       #d9f5e8 0%,
       #94d9c1 48%,
-      #8bc9dc 100%
-    );
+      #8bc9dc 100%);
 }
 
 
@@ -1541,12 +1488,10 @@ footer,
   height: 74px;
 
   background:
-    linear-gradient(
-      135deg,
+    linear-gradient(135deg,
       #f2fffa 0%,
       #c8eddd 48%,
-      #b9e5f0 100%
-    );
+      #b9e5f0 100%);
 }
 
 
@@ -1568,17 +1513,14 @@ footer,
   border-radius: 999px;
 
   background:
-    linear-gradient(
-      180deg,
+    linear-gradient(180deg,
       #ffffff,
-      #83e4d1
-    );
+      #83e4d1);
 
   opacity: 0;
 
   transform:
-    rotate(10deg)
-    scaleY(0);
+    rotate(10deg) scaleY(0);
 
   transform-origin: top;
 
@@ -1613,27 +1555,21 @@ footer,
     18px 22px 20px 18px;
 
   background:
-    linear-gradient(
-      135deg,
+    linear-gradient(135deg,
       #effff8 0 30%,
       #a9dfcb 30% 63%,
-      #69bdd4 63% 100%
-    );
+      #69bdd4 63% 100%);
 
   clip-path:
-    polygon(
-      13% 0,
+    polygon(13% 0,
       100% 13%,
       78% 100%,
-      0 100%
-    );
+      0 100%);
 
   opacity: 0;
 
   transform:
-    translateX(-12px)
-    rotate(0deg)
-    scale(0.97);
+    translateX(-12px) rotate(0deg) scale(0.97);
 
   box-shadow:
     0 28px 48px rgba(0, 0, 0, 0.25);
@@ -1649,21 +1585,15 @@ footer,
   inset: 0;
 
   background:
-    radial-gradient(
-      circle at 62% 38%,
+    radial-gradient(circle at 62% 38%,
       rgba(45, 158, 141, 0.70) 0 4px,
-      transparent 5px
-    ),
-    radial-gradient(
-      circle at 48% 72%,
+      transparent 5px),
+    radial-gradient(circle at 48% 72%,
       rgba(49, 152, 189, 0.60) 0 4px,
-      transparent 5px
-    ),
-    radial-gradient(
-      circle at 35% 50%,
+      transparent 5px),
+    radial-gradient(circle at 35% 50%,
       rgba(255, 255, 255, 0.60) 0 3px,
-      transparent 4px
-    );
+      transparent 4px);
 }
 
 
@@ -1685,18 +1615,15 @@ footer,
   opacity: 0;
 
   transform:
-    translate(80px, -20px)
-    rotate(-34deg);
+    translate(80px, -20px) rotate(-34deg);
 
   transform-origin: right center;
 
   transition:
-    1s cubic-bezier(
-      0.22,
+    1s cubic-bezier(0.22,
       0.82,
       0.22,
-      1
-    );
+      1);
 }
 
 .knife-blade {
@@ -1712,12 +1639,10 @@ footer,
     999px 4px 4px 999px;
 
   background:
-    linear-gradient(
-      90deg,
+    linear-gradient(90deg,
       #ffffff,
       #d7f7f0 55%,
-      #91c8d8
-    );
+      #91c8d8);
 
   box-shadow:
     0 14px 28px rgba(0, 0, 0, 0.25);
@@ -1752,11 +1677,9 @@ footer,
   border-radius: 999px;
 
   background:
-    linear-gradient(
-      135deg,
+    linear-gradient(135deg,
       #176c59,
-      #164d65
-    );
+      #164d65);
 
   box-shadow:
     inset 8px 0 10px rgba(255, 255, 255, 0.10),
@@ -1772,44 +1695,36 @@ footer,
   opacity: 1;
 
   transform:
-    translate(-205px, 128px)
-    rotate(-21deg);
+    translate(-205px, 128px) rotate(-21deg);
 }
 
 .cake.sliced .knife {
   opacity: 0;
 
   transform:
-    translate(-245px, 170px)
-    rotate(-12deg);
+    translate(-245px, 170px) rotate(-12deg);
 }
 
 .cake.sliced .cake-top,
 .cake.sliced .cake-middle,
 .cake.sliced .cake-bottom {
   clip-path:
-    polygon(
-      0 0,
+    polygon(0 0,
       62% 0,
       52% 100%,
-      0 100%
-    );
+      0 100%);
 }
 
 .cake.sliced .cake-slice {
   opacity: 1;
 
   transform:
-    translate(78px, 34px)
-    rotate(12deg)
-    scale(1);
+    translate(78px, 34px) rotate(12deg) scale(1);
 }
 
 .cake.sliced .candles {
   transform:
-    translateX(-83%)
-    translateY(-4px)
-    rotate(-5deg);
+    translateX(-83%) translateY(-4px) rotate(-5deg);
 }
 
 
@@ -1832,12 +1747,10 @@ footer,
   cursor: pointer;
 
   background:
-    linear-gradient(
-      135deg,
+    linear-gradient(135deg,
       #237b65,
       #279d82 48%,
-      #318faf 100%
-    );
+      #318faf 100%);
 
   border:
     1px solid rgba(255, 255, 255, 0.28);
@@ -1853,16 +1766,13 @@ footer,
 
 .cut-cake-btn:hover {
   transform:
-    translateY(-4px)
-    scale(1.03);
+    translateY(-4px) scale(1.03);
 
   background:
-    linear-gradient(
-      135deg,
+    linear-gradient(135deg,
       #2d9d7e,
       #35b69a 48%,
-      #46acd0 100%
-    );
+      #46acd0 100%);
 
   box-shadow:
     0 20px 45px rgba(23, 91, 75, 0.34);
@@ -1887,12 +1797,10 @@ footer,
   color: #ffffff;
 
   background:
-    linear-gradient(
-      135deg,
+    linear-gradient(135deg,
       rgba(10, 69, 54, 0.82),
       rgba(15, 86, 86, 0.72),
-      rgba(18, 82, 112, 0.82)
-    ),
+      rgba(18, 82, 112, 0.82)),
     var(--final-image) center/cover;
 
   overflow: hidden;
@@ -1906,16 +1814,12 @@ footer,
   inset: 0;
 
   background:
-    radial-gradient(
-      circle at 20% 30%,
+    radial-gradient(circle at 20% 30%,
       rgba(73, 198, 192, 0.24),
-      transparent 28%
-    ),
-    radial-gradient(
-      circle at 80% 70%,
+      transparent 28%),
+    radial-gradient(circle at 80% 70%,
       rgba(85, 185, 216, 0.22),
-      transparent 30%
-    );
+      transparent 30%);
 
   pointer-events: none;
 }
@@ -1963,11 +1867,9 @@ footer,
   text-align: center;
 
   background:
-    linear-gradient(
-      135deg,
+    linear-gradient(135deg,
       rgba(217, 243, 232, 0.45),
-      rgba(185, 231, 245, 0.42)
-    );
+      rgba(185, 231, 245, 0.42));
 }
 
 .night .footer {
@@ -2014,16 +1916,14 @@ footer,
 @keyframes float {
   50% {
     transform:
-      translateY(-26px)
-      rotate(8deg);
+      translateY(-26px) rotate(8deg);
   }
 }
 
 @keyframes flicker {
   to {
     transform:
-      scale(1.15)
-      translateY(-2px);
+      scale(1.15) translateY(-2px);
 
     opacity: 0.84;
   }
@@ -2034,9 +1934,7 @@ footer,
     opacity: 0;
 
     transform:
-      translateX(-50%)
-      translateY(0)
-      scale(0.35);
+      translateX(-50%) translateY(0) scale(0.35);
   }
 
   20% {
@@ -2047,23 +1945,19 @@ footer,
     opacity: 0;
 
     transform:
-      translateX(-50%)
-      translateY(-58px)
-      scale(2.3);
+      translateX(-50%) translateY(-58px) scale(2.3);
   }
 }
 
 @keyframes cutTrace {
   0% {
     transform:
-      rotate(10deg)
-      scaleY(0);
+      rotate(10deg) scaleY(0);
   }
 
   100% {
     transform:
-      rotate(10deg)
-      scaleY(1);
+      rotate(10deg) scaleY(1);
   }
 }
 
@@ -2148,11 +2042,9 @@ footer,
     border-radius: 999px;
 
     background:
-      linear-gradient(
-        135deg,
+      linear-gradient(135deg,
         rgba(224, 248, 239, 0.65),
-        rgba(204, 235, 245, 0.65)
-      );
+        rgba(204, 235, 245, 0.65));
   }
 
   .hero,
@@ -2175,11 +2067,9 @@ footer,
   .final-page h1,
   .cake-page h1 {
     font-size:
-      clamp(
-        52px,
+      clamp(52px,
         12vw,
-        82px
-      );
+        82px);
 
     letter-spacing: -2px;
   }
@@ -2200,10 +2090,8 @@ footer,
 
   .reason-grid {
     grid-template-columns:
-      repeat(
-        auto-fit,
-        minmax(180px, 1fr)
-      );
+      repeat(auto-fit,
+        minmax(180px, 1fr));
 
     padding-inline: 6%;
   }
@@ -2314,11 +2202,9 @@ footer,
   .final-page h1,
   .cake-page h1 {
     font-size:
-      clamp(
-        44px,
+      clamp(44px,
         15vw,
-        62px
-      );
+        62px);
 
     line-height: 0.92;
 
@@ -2469,6 +2355,12 @@ footer,
     border-radius: 28px;
   }
 
+  .letter-paper .letter-signoff {
+    right: 22px;
+    bottom: 18px;
+    font-size: 12px;
+  }
+
   .letter-paper p:last-child {
     font-size: 15px;
 
@@ -2561,11 +2453,9 @@ footer,
   .final-page h1,
   .cake-page h1 {
     font-size:
-      clamp(
-        39px,
+      clamp(39px,
         14vw,
-        50px
-      );
+        50px);
   }
 
   .script-text {
@@ -2829,8 +2719,8 @@ footer,
 /* ===== LILA LETTER: SOFT ROMANTIC FLOWERS ===== */
 /* Scoped only to the envelope on the letter page */
 
-main.letter-page > #envelope::before,
-main.letter-page > #envelope::after {
+main.letter-page>#envelope::before,
+main.letter-page>#envelope::after {
   position: absolute;
   content: "✿";
   display: block;
@@ -2849,13 +2739,13 @@ main.letter-page > #envelope::after {
   filter: drop-shadow(0 2px 5px rgba(23, 91, 75, 0.12));
 }
 
-main.letter-page > #envelope::before {
+main.letter-page>#envelope::before {
   top: 8px;
   left: -16px;
   transform: rotate(-15deg);
 }
 
-main.letter-page > #envelope::after {
+main.letter-page>#envelope::after {
   right: -15px;
   bottom: 24px;
   transform: rotate(18deg) scale(0.85);
@@ -2914,7 +2804,9 @@ main.letter-page::after {
 
 /* Very slow, gentle movement */
 @keyframes lilaHeartFloat {
-  0%, 100% {
+
+  0%,
+  100% {
     transform: translateY(0) rotate(-5deg);
   }
 
@@ -2924,7 +2816,9 @@ main.letter-page::after {
 }
 
 @keyframes lilaSparkleFloat {
-  0%, 100% {
+
+  0%,
+  100% {
     transform: translateY(0) rotate(0deg);
     opacity: 0.55;
   }
@@ -2937,6 +2831,7 @@ main.letter-page::after {
 
 /* Respect reduced-motion preferences */
 @media (prefers-reduced-motion: reduce) {
+
   main.letter-page::before,
   main.letter-page::after {
     animation: none;
@@ -2945,37 +2840,31 @@ main.letter-page::after {
 
 /* ===== LILA LETTER: SOFT ENVELOPE FINISH ===== */
 
-main.letter-page > #envelope .env-body {
+main.letter-page>#envelope .env-body {
   background:
-  repeating-linear-gradient(
-    115deg,
-    rgba(255, 255, 255, 0.025) 0px,
-    rgba(255, 255, 255, 0.025) 1px,
-    transparent 1px,
-    transparent 5px
-  ),
-  linear-gradient(
-    135deg,
-    rgba(255, 255, 255, 0.20),
-    rgba(255, 255, 255, 0.02) 48%,
-    rgba(23, 91, 75, 0.04)
-  ),
-  linear-gradient(
-    135deg,
-    #b8e8d5 0%,
-    #83d2b9 48%,
-    #91d8e8 100%
-  );
+    repeating-linear-gradient(115deg,
+      rgba(255, 255, 255, 0.025) 0px,
+      rgba(255, 255, 255, 0.025) 1px,
+      transparent 1px,
+      transparent 5px),
+    linear-gradient(135deg,
+      rgba(255, 255, 255, 0.20),
+      rgba(255, 255, 255, 0.02) 48%,
+      rgba(23, 91, 75, 0.04)),
+    linear-gradient(135deg,
+      #b8e8d5 0%,
+      #83d2b9 48%,
+      #91d8e8 100%);
 }
 
 /* ===== LILA LETTER: ENVELOPE CORNER DECOR ===== */
 
-main.letter-page > #envelope .env-body {
+main.letter-page>#envelope .env-body {
   overflow: hidden;
 }
 
-main.letter-page > #envelope .env-body::before,
-main.letter-page > #envelope .env-body::after {
+main.letter-page>#envelope .env-body::before,
+main.letter-page>#envelope .env-body::after {
   content: "✧";
   position: absolute;
   z-index: 2;
@@ -2986,14 +2875,14 @@ main.letter-page > #envelope .env-body::after {
   text-shadow: 0 1px 8px rgba(255, 255, 255, 0.4);
 }
 
-main.letter-page > #envelope .env-body::before {
+main.letter-page>#envelope .env-body::before {
   top: 18px;
   left: 20px;
   font-size: 23px;
   transform: rotate(-12deg);
 }
 
-main.letter-page > #envelope .env-body::after {
+main.letter-page>#envelope .env-body::after {
   right: 20px;
   bottom: 18px;
   font-size: 28px;
@@ -3002,42 +2891,38 @@ main.letter-page > #envelope .env-body::after {
 
 /* ===== LILA LETTER: ENVELOPE SIDE FLOWERS ===== */
 
-main.letter-page > #envelope .env-body {
+main.letter-page>#envelope .env-body {
   position: absolute;
 }
 
-main.letter-page > #envelope .env-body {
+main.letter-page>#envelope .env-body {
   background-image:
-    radial-gradient(
-      circle,
+    radial-gradient(circle,
       rgba(255, 255, 255, 0.18) 1px,
-      transparent 2px
-    ),
-    linear-gradient(
-      135deg,
+      transparent 2px),
+    linear-gradient(135deg,
       #b8e8d5 0%,
       #83d2b9 48%,
-      #91d8e8 100%
-    );
+      #91d8e8 100%);
   background-size: 18px 18px, 100% 100%;
 }
 
 /* Ornamen sisi kiri dan kanan */
-main.letter-page > #envelope .env-body {
+main.letter-page>#envelope .env-body {
   --side-decoration: "❀";
 }
 
-main.letter-page > #envelope .env-body .side-decoration {
+main.letter-page>#envelope .env-body .side-decoration {
   display: none;
 }
 
-main.letter-page > #envelope .env-body::marker {
+main.letter-page>#envelope .env-body::marker {
   content: none;
 }
 
 /* ===== ENVELOPE SIDE FLOWERS ===== */
 
-main.letter-page > #envelope .env-side-flower {
+main.letter-page>#envelope .env-side-flower {
   position: absolute;
   top: 50%;
   z-index: 3;
@@ -3048,12 +2933,12 @@ main.letter-page > #envelope .env-side-flower {
   filter: drop-shadow(0 2px 4px rgba(23, 91, 75, 0.10));
 }
 
-main.letter-page > #envelope .env-side-left {
+main.letter-page>#envelope .env-side-left {
   left: 18px;
   transform: translateY(-50%) rotate(-12deg);
 }
 
-main.letter-page > #envelope .env-side-right {
+main.letter-page>#envelope .env-side-right {
   right: 18px;
   transform: translateY(-50%) rotate(12deg);
 }
@@ -3061,57 +2946,175 @@ main.letter-page > #envelope .env-side-right {
 /* ===== LILA LETTER: SOFT PEARL DETAILS ===== */
 
 /* Mutiara transparan di permukaan badan amplop */
-main.letter-page > #envelope .env-body {
+main.letter-page>#envelope .env-body {
   position: absolute;
   isolation: isolate;
 }
 
 /* Lapisan mutiara dekoratif */
-main.letter-page > #envelope .env-body {
+main.letter-page>#envelope .env-body {
   background-image:
-    radial-gradient(
-      circle at 13% 32%,
+    radial-gradient(circle at 13% 32%,
       rgba(255, 255, 255, 0.78) 0,
       rgba(255, 255, 255, 0.38) 2px,
       rgba(255, 255, 255, 0.08) 4px,
-      transparent 6px
-    ),
-    radial-gradient(
-      circle at 24% 72%,
+      transparent 6px),
+    radial-gradient(circle at 24% 72%,
       rgba(255, 255, 255, 0.72) 0,
       rgba(255, 255, 255, 0.30) 2px,
-      transparent 5px
-    ),
-    radial-gradient(
-      circle at 76% 29%,
+      transparent 5px),
+    radial-gradient(circle at 76% 29%,
       rgba(255, 255, 255, 0.76) 0,
       rgba(255, 255, 255, 0.32) 2px,
-      transparent 5px
-    ),
-    radial-gradient(
-      circle at 88% 68%,
+      transparent 5px),
+    radial-gradient(circle at 88% 68%,
       rgba(255, 255, 255, 0.72) 0,
       rgba(255, 255, 255, 0.28) 2px,
-      transparent 5px
-    ),
-    radial-gradient(
-      circle at 50% 82%,
+      transparent 5px),
+    radial-gradient(circle at 50% 82%,
       rgba(255, 255, 255, 0.42) 0,
       rgba(255, 255, 255, 0.12) 3px,
-      transparent 6px
-    ),
-    linear-gradient(
-      135deg,
+      transparent 6px),
+    linear-gradient(135deg,
       #b8e8d5 0%,
       #83d2b9 48%,
-      #91d8e8 100%
-    );
+      #91d8e8 100%);
   background-size: 100% 100%;
 }
 
 /* Titik mutiara kecil tambahan di atas permukaan */
-main.letter-page > #envelope .env-body .env-side-flower {
+main.letter-page>#envelope .env-body .env-side-flower {
   text-shadow:
     0 1px 5px rgba(255, 255, 255, 0.45),
     0 0 10px rgba(255, 255, 255, 0.18);
+}
+
+/* =========================================
+   LILA - FALLING TULIP PETALS
+   Deeper Mint • Turquoise • Sky Blue
+   ========================================= */
+
+.tulip-petal-layer {
+  position: fixed;
+  inset: 0;
+
+  /* Di atas background, di belakang konten */
+  z-index: 0;
+
+  overflow: hidden;
+  pointer-events: none;
+  contain: layout paint;
+}
+
+.tulip-petal {
+  position: absolute;
+  top: -30px;
+
+  display: block;
+  width: 12px;
+  height: 19px;
+
+  border-radius: 85% 0 85% 0;
+
+  background: linear-gradient(
+    145deg,
+    #8de0bd 0%,
+    #36ad88 55%,
+    #21866f 100%
+  );
+
+  box-shadow:
+    0 2px 8px rgba(21, 91, 75, 0.22),
+    0 0 5px rgba(73, 198, 192, 0.25);
+
+  transform: rotate(var(--petal-rotation));
+
+  animation: tulipPetalFall linear infinite;
+  will-change: transform;
+}
+
+/* Turquoise */
+.tulip-petal:nth-child(3n) {
+  background: linear-gradient(
+    145deg,
+    #9be8df 0%,
+    #36bdb2 55%,
+    #168e91 100%
+  );
+}
+
+/* Mint */
+.tulip-petal:nth-child(4n) {
+  width: 10px;
+  height: 16px;
+
+  background: linear-gradient(
+    145deg,
+    #b1efd0 0%,
+    #63c99e 55%,
+    #299a79 100%
+  );
+}
+
+/* Sky blue */
+.tulip-petal:nth-child(5n) {
+  background: linear-gradient(
+    145deg,
+    #a5e4f3 0%,
+    #55b9d8 55%,
+    #2586ad 100%
+  );
+}
+
+/* Falling animation */
+@keyframes tulipPetalFall {
+  0% {
+    transform:
+      translate3d(0, -5vh, 0)
+      rotate(var(--petal-rotation))
+      scale(var(--petal-scale));
+  }
+
+  25% {
+    transform:
+      translate3d(var(--petal-drift-1), 27vh, 0)
+      rotate(160deg)
+      scale(var(--petal-scale));
+  }
+
+  55% {
+    transform:
+      translate3d(var(--petal-drift-2), 62vh, 0)
+      rotate(340deg)
+      scale(var(--petal-scale));
+  }
+
+  80% {
+    transform:
+      translate3d(var(--petal-drift-3), 91vh, 0)
+      rotate(520deg)
+      scale(var(--petal-scale));
+  }
+
+  100% {
+    transform:
+      translate3d(var(--petal-drift), 112vh, 0)
+      rotate(720deg)
+      scale(var(--petal-scale));
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .tulip-petal {
+    width: 9px;
+    height: 14px;
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .tulip-petal-layer {
+    display: none;
+  }
 }

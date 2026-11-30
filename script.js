@@ -103,7 +103,7 @@ if (reasonGrid) {
   const imageFolder = reasonGrid.dataset.imageFolder || 'assets';
   const reasonImages = Array.from({ length: 30 }, (_, index) => `${imageFolder}/${index + 1}.jpg`);
 
-reasonGrid.innerHTML = reasons.slice(0, 30)
+  reasonGrid.innerHTML = reasons.slice(0, 30)
     .map((reason, index) => {
       const image = reasonImages[index % reasonImages.length];
       return `
@@ -177,10 +177,67 @@ cutCakeBtn?.addEventListener('click', async () => {
   cake.classList.add('sliced');
   await wait(900);
 
-  cakeStageText.textContent = 'first slice for my Lalaboooo 🎉';
+  cakeStageText.textContent = 'first slice for my Lilaaaa 🎉';
   cutCakeBtn.textContent = 'Cake Cut 🎉';
 
   if (typeof confetti === 'function') {
     confetti({ particleCount: 280, spread: 115, origin: { y: 0.62 } });
   }
 });
+
+/* =========================================
+   LILA - FALLING TULIP PETALS
+   Memories, Reasons & Letter only
+   ========================================= */
+
+if (
+  document.body.dataset.tulipPetals === 'true' &&
+  !window.matchMedia('(prefers-reduced-motion: reduce)').matches
+) {
+  const petalLayer = document.createElement('div');
+
+  petalLayer.className = 'tulip-petal-layer';
+  petalLayer.setAttribute('aria-hidden', 'true');
+
+  // Jumlah kelopak menyesuaikan perangkat
+  const petalCount = window.innerWidth <= 600 ? 13 : 32;
+
+  for (let i = 0; i < petalCount; i++) {
+    const petal = document.createElement('span');
+
+    petal.className = 'tulip-petal';
+
+    // Variasi kecepatan dan posisi
+    const duration = 12 + Math.random() * 10;
+    const delay = -(Math.random() * duration);
+
+    // Gerakan angin ke kiri dan kanan
+    const driftValue = Math.round(Math.random() * 220 - 110);
+
+    // Variasi ukuran dan rotasi
+    const size = 0.65 + Math.random() * 0.75;
+    const startRotation = Math.round(Math.random() * 360);
+
+    // Posisi awal menyebar di seluruh layar
+    petal.style.left = `${Math.random() * 100}%`;
+
+    petal.style.animationDuration = `${duration}s`;
+    petal.style.animationDelay = `${delay}s`;
+
+    // Gerakan angin
+    petal.style.setProperty('--petal-drift', `${driftValue}px`);
+    petal.style.setProperty('--petal-drift-1', `${Math.round(driftValue * 0.35)}px`);
+    petal.style.setProperty('--petal-drift-2', `${Math.round(driftValue * -0.2)}px`);
+    petal.style.setProperty('--petal-drift-3', `${Math.round(driftValue * 0.7)}px`);
+
+    petal.style.setProperty('--petal-scale', size);
+    petal.style.setProperty('--petal-rotation', `${startRotation}deg`);
+
+    // Transparansi acak agar terlihat natural
+    petal.style.opacity = `${0.23 + Math.random() * 0.18}`;
+
+    petalLayer.appendChild(petal);
+  }
+
+  document.body.appendChild(petalLayer);
+}
