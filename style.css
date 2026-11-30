@@ -3118,3 +3118,22 @@ main.letter-page>#envelope .env-body .env-side-flower {
     display: none;
   }
 }
+
+/* =========================================
+   TULIP PETALS - LAYER FIX
+   ========================================= */
+
+/* Kelopak berada di atas background */
+body[data-tulip-petals="true"] .tulip-petal-layer {
+  z-index: 1;
+}
+
+/* Konten tetap berada di depan kelopak */
+body[data-tulip-petals="true"] .sub-hero,
+body[data-tulip-petals="true"] .masonry,
+body[data-tulip-petals="true"] .reason-grid,
+body[data-tulip-petals="true"] .letter-page,
+body[data-tulip-petals="true"] .footer {
+  position: relative;
+  z-index: 2;
+}
